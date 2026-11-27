@@ -1,0 +1,8 @@
+
+/**
+ * 由 Fantastic-mobile 提供技术支持
+ * Powered by Fantastic-mobile
+ * https://fantastic-mobile.hurui.me
+ */
+  
+import{t as e}from"./AppPageLayout-D9FxQIMs.js";import{$ as t,m as n,s as r}from"./src-wcx4_nXa.js";import{I as i,Z as a,_ as o,d as s,f as c,g as l,v as u}from"./runtime-core.esm-bundler-B0RW457Z.js";import{t as d}from"./logo-C5oMEQ4t.js";var f={};function p(e,t){let n=r;return i(),c(n,{class:`m-0`},{default:a(()=>[...t[0]||(t[0]=[l(` PageMain 是最常用的页面组件，几乎所有页面都会使用到 `,-1)])]),_:1})}var m=t(f,[[`render`,p]]),h={};function g(e,t){let n=r;return i(),c(n,{title:`你可以设置一个自定义的标题`,class:`m-0`},{default:a(()=>[...t[0]||(t[0]=[l(` 这里放页面内容 `,-1)])]),_:1})}var _=t(h,[[`render`,g]]),v={},y={class:`flex items-center justify-between`};function b(e,t){let u=n,d=r;return i(),c(d,{class:`m-0`},{title:a(()=>[s(`div`,y,[t[1]||(t[1]=l(` 通过 slot 设置标题 `,-1)),o(u,{size:`sm`,variant:`outline`},{default:a(()=>[...t[0]||(t[0]=[l(` 自定义按钮 `,-1)])]),_:1})])]),default:a(()=>[t[2]||(t[2]=l(` 这里放页面内容 `,-1))]),_:1})}var x=t(v,[[`render`,b]]),S={};function C(e,t){let n=r;return i(),c(n,{title:`带展开/收起功能`,collaspe:``,height:`20vh`,class:`m-0`},{default:a(()=>[...t[0]||(t[0]=[s(`h1`,{class:`text-2xl font-bold`},` Fantastic-mobile `,-1),s(`img`,{src:d,class:`w-40`},null,-1)])]),_:1})}var w=t(S,[[`render`,C]]),T=u({__name:`index`,setup(t){return(t,n)=>{let l=r,u=e;return i(),c(u,{navbar:``},{default:a(()=>[s(`div`,null,[o(l,null,{default:a(()=>[o(m)]),_:1}),o(l,null,{default:a(()=>[o(_)]),_:1}),o(l,null,{default:a(()=>[o(x)]),_:1}),o(l,null,{default:a(()=>[o(w)]),_:1})])]),_:1})}}});export{T as default};
